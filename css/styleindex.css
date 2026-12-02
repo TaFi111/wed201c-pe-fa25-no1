@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.header-content {
+    margin-top: 10px;
+}
+
+.logo img {
+    width: 100px;
+    height: 100px;
+}
+
+.user img {
+    width: 40px;
+    height: auto;
+}
+
+.user p {
+    text-align: center;
+}
+
+.user-login {
+    border-radius: 50%;
+    margin-left: 15px;
+}
+
+.navbar > .container-fluid .navbar-brand {
+    color: white;
+}
+
+.navbar-inverse {
+    border-style: none;
+    border-radius: 0;
+}
+
+.navbar-inverse .navbar-nav > .active > a {
+    background-color: #F46C38;
+}
+
+.navbar-inverse .navbar-nav > li > a {
+    color: white;
+    background-color: #28B310;
+}
+
+.nav.sidebar.navbar.sidebar > .container .navbar-brand,
+.navbar > .container-fluid .navbar-brand {
+    background-color: #0444A6;
+}
+
+.navbar-inverse .navbar-nav > .active > a,
+.navbar-inverse .navbar-nav > .active > a:focus,
+.navbar-inverse .navbar-nav > .active > a:hover {
+    background-color: #F26B38;
+}
+
+nav.navbar.navbar-inverse.sidebar {
+    width: 100%;
+}
+
+.menu-content nav.sidebar {
+    background-color: #28B310;
+    margin-left: 0;
+}
+
+.active a {
+    font-weight: bold;
+}
+
+.detailed-content {
+    margin-top: 20px;
+}
+
+.title h2 {
+    color: #F46C38;
+    text-align: center;
+    margin: 30px;
+}
+
+.search-content {
+    width: 40%;
+    margin-left: 60%;
+}
+
+#adv-search {
+    width: 100%;
+    margin-right: 0 !important;
+    margin-bottom: 15px;
+}
+
+#adv-search .btn-group {
+    display: flex;
+}
+
+#adv-search .dropdown-toggle {
+    border-radius: 0;
+    border-left: 0;
+    border: 1px solid #CCCCCC;
+}
+
+#adv-search .btn-primary {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    margin-left: -1px;
+}
+
+.table-content .table thead tr {
+    background-color: #ffffff;
+}
+
+.table-content .table tbody tr:nth-child(odd) {
+    background-color: #e6e6e6;
+}
+
+.table-content .table tbody tr:nth-child(even) {
+    background-color: #ffffff;
+}
+
+.table-content .table-bordered > thead > tr > th,
+.table-content .table-bordered > tbody > tr > td {
+    border: 1px solid #cccccc;
+}
+
+.table-content .table th:nth-child(1) {
+    width: 15%;
+}
+
+.table-content .table th:nth-child(2) {
+    width: 38%;
+}
+
+.table-content .table th:nth-child(3) {
+    width: 30%;
+}
+
+.phone-img img {
+    width: 80%;
+    height: auto;
+}
+
+.store img {
+    width: 100%;
+}
+
+.store p {
+    margin: 20px 10px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.footer-content p,
+.footer-content h5 {
+    text-align: center;
+    color: white;
+    margin-top: 5px;
+}
+
+.footer-content {
+    background-color: #0444A6;
+    padding: 20px;
+    margin: 0px -15px;
+    line-height: 1.5;
+}
+
+#adv-search .dropdown-menu {
+    padding: 15px 20px;
+    min-width: 260px;
+}
+
+#adv-search .form-horizontal .form-group {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+#adv-search .dropdown-menu .btn-primary {
+    border-radius: 4px;
+    margin-left: 0;
+}
+
+@media (min-width: 992px) {
+    .detailed-content {
+        display: flex;
+    }
+
+    .detailed-content::before,
+    .detailed-content::after {
+        content: none;
+    }
+
+    .menu-content nav.sidebar {
+        height: 100%;
+        margin-bottom: 0;
+    }
+}
+
+@media screen and (max-width: 767.98px) {
+    .header-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .header-content::before,
+    .header-content::after {
+        content: none;
+    }
+
+    .logo img {
+        width: 55px;
+        height: auto;
+    }
+
+    .user {
+        margin-left: 0;
+    }
+
+    .user img {
+        width: 24px;
+        height: auto;
+    }
+
+    .user-login {
+        margin-left: 6px;
+    }
+
+    .user p {
+        font-size: 12px;
+        margin-bottom: 2px;
+    }
+
+    .title h2 {
+        font-size: 24px;
+    }
+
+    .menu-content {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .right-side {
+        margin: 5%;
+    }
+
+    .search-content {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .phone-img img {
+        display: block;
+        margin: 0 auto 15px auto;
+    }
+
+    .store p {
+        font-size: 16px;
+    }
+
+    .footer-content {
+        padding: 15px;
+    }
+
+    .footer-content p,
+    .footer-content h5 {
+        margin: 6px 5px;
+        line-height: 1.5;
+        font-size: 13px;
+    }
+}
